@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Projeto Futebol</title>
+</head>
+<body>
+
+  <h1>Futebol Brasileiro ⚽</h1>
+
+  <h2>Sobre o Futebol</h2>
+  <p>O futebol é o esporte mais popular do Brasil e do mundo.</p>
+
+  <h2>Meu Time Favorito</h2>
+  <p>Meu time favorito é o Flamengo.</p>
+
+  <h2>Jogadores Famosos</h2>
+  <ul>
+    <li>Pelé</li>
+    <li>Romário</li>
+    <li>Ronaldo Fenômeno</li>
+    <li>Neymar Jr</li>
+  </ul>
+
+  <h2>Maiores Títulos do Futebol Brasileiro</h2>
+  <ul>
+    <li>5 Copas do Mundo</li>
+    <li>Várias Libertadores</li>
+    <li>Campeonato Brasileiro</li>
+  </ul>
+
+  <h2>Estádios Famosos</h2>
+  <p>Maracanã, Morumbi e Mineirão são alguns dos estádios mais conhecidos.</p>
+
+  <h2>Integrantes da Dupla</h2>
+  <p>Aluno 1: vitor felipe</p>
+  <p>Aluno 2: vitor manoel</p>
+
+  <h2>1.0</h2>
+  <p>Primeira versão criada.</p>
+
+</body>
+</html>
